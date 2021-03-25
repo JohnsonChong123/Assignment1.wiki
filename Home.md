@@ -6,7 +6,9 @@ This project website also about the covid vaccine website.
 There are 3 covid-19 vaccines we would like to cover.
 
 UK vaccine - AstraZeneca (using as a vector the modified chimpanzee adenovirus ChAdOx1)
+
 China vaccine - Sinovac (killed viral particles to expose the body's immune system)
+
 German vaccine - Pfizer-BioNTech (using m-RNA technology)
 
 
