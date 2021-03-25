@@ -9,6 +9,7 @@ Missing HTML
 
 The pages missing content
 * Covid-19 Information
+* Symptoms of getting Covid-19
 * Covid-19 Vaccine Information
 * Benefits of taking Covid-19 vaccine
 * Type of Covid-19 Vaccine
