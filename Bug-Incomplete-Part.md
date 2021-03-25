@@ -8,5 +8,9 @@ Missing HTML
 * Page 4 Html
 
 The pages missing content
+* Covid-19 Information
+* Covid-19 Vaccine Information
+* Benefits of taking Covid-19 vaccine
+* Type of Covid-19 Vaccine
 
 
