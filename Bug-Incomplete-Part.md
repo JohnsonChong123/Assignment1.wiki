@@ -1,6 +1,6 @@
 # Bug & Incomplete Part
 
-Menu 1 Doesnt Have a hyperlink page to 
+Menu 1 Page when click on the Menu Navigation Theres no feedback for the user to know there are in the Menu 1 Page
 
 Missing HTML
 * Page 2 Html 
